@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "type": "scatter",
+      "mode": "lines",
+      "x": [0, 2.4, 0, 0],
+      "y": [4.1569, 0, 0, 4.1569],
+      "line": {
+        "color": "#2563eb",
+        "width": 4
+      },
+      "fill": "toself",
+      "fillcolor": "rgba(37, 99, 235, 0.08)",
+      "hoverinfo": "skip",
+      "showlegend": false
+    },
+    {
+      "type": "scatter",
+      "mode": "lines",
+      "x": [0.32, 0.32, 0],
+      "y": [0, 0.32, 0.32],
+      "line": {
+        "color": "#111827",
+        "width": 2
+      },
+      "hoverinfo": "skip",
+      "showlegend": false
+    }
+  ],
+  "layout": {
+    "annotations": [
+      {
+        "x": 1.2,
+        "y": -0.4,
+        "text": "O = x",
+        "showarrow": false,
+        "font": {
+          "size": 15,
+          "color": "#dc2626"
+        }
+      },
+      {
+        "x": 1.55,
+        "y": 2.3,
+        "text": "H = 10",
+        "showarrow": false,
+        "font": {
+          "size": 15,
+          "color": "#1f2937"
+        }
+      },
+      {
+        "x": 0.48,
+        "y": 3.65,
+        "text": "p = 30°",
+        "showarrow": false,
+        "font": {
+          "size": 14,
+          "color": "#15803d"
+        }
+      }
+    ],
+    "xaxis": {
+      "range": [-0.8, 3.2],
+      "showgrid": false,
+      "zeroline": false,
+      "showticklabels": false,
+      "fixedrange": true
+    },
+    "yaxis": {
+      "range": [-0.8, 4.9],
+      "showgrid": false,
+      "zeroline": false,
+      "showticklabels": false,
+      "scaleanchor": "x",
+      "scaleratio": 1,
+      "fixedrange": true
+    },
+    "plot_bgcolor": "#f9fafb",
+    "paper_bgcolor": "white",
+    "font": {
+      "family": "Arial, sans-serif",
+      "size": 12,
+      "color": "#1f2937"
+    },
+    "margin": {
+      "l": 15,
+      "r": 15,
+      "t": 15,
+      "b": 15
+    },
+    "showlegend": false
+  }
+}
